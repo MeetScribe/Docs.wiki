@@ -1,9 +1,12 @@
 ==Endpoints==
-Health check endpoint: https://na-prod.meetscribeapi.com/v1/health
+Health check endpoint: 
+<code>https://na-prod.meetscribeapi.com/v1/health</code>
 
-Transcription service rest endpoint: https://na-prod.meetscribeapi.com/v1/transcriptions/external
+Transcription service rest endpoint: 
+<code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
 
-Transcription service websocket endpoint:
+Transcription service websocket endpoint: 
+<code>wss://na-prod.meetscribeapi.com/speech/{sessionId}</code>
 
 ==Authentication==
 ===Getting API Keys===
