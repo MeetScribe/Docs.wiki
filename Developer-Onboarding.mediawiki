@@ -1,11 +1,14 @@
 ==Endpoints==
-Health check endpoint: 
+Health check endpoint:
+
 <code>https://na-prod.meetscribeapi.com/v1/health</code>
 
-Transcription service rest endpoint: 
+Transcription service rest endpoint:
+
 <code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
 
-Transcription service websocket endpoint: 
+Transcription service websocket endpoint:
+
 <code>wss://na-prod.meetscribeapi.com/speech/{sessionId}</code>
 
 ==Authentication==
@@ -24,14 +27,16 @@ Request:
 {
   "credentialId": "Temporarily not needed",
   "credentialSecret": "Temporarily not needed",
-  "languageCode": "de-DE en-AU en-CA en-GB en-US es-ES fr-FR it-IT ja-JP yue-Hant-HK cmn-Hans-CN"
+  "languageCode": "<de-DE | en-AU | en-CA | en-GB | en-US | es-ES fr-FR | it-IT | ja-JP | yue-Hant-HK | cmn-Hans-CN>"
 }
 </poem>
 
 Response:
-<code>
-
-</code>
+<poem>
+{
+  "transcriptionSessionId": "<sessionId>"
+}
+</poem>
 ==Downsampling==
 
 ==Caveats==
