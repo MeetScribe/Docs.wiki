@@ -23,7 +23,6 @@ Post to RestEndpoint:
 <code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
 
 Request:
-<code>
 <poem>
 {
   "credentialId": "Temporarily not needed",
@@ -31,7 +30,7 @@ Request:
   "languageCode": "de-DE | en-AU | en-CA | en-GB | en-US | es-ES fr-FR | it-IT | ja-JP | yue-Hant-HK | cmn-Hans-CN"
 }
 </poem>
-</code>
+
 
 Response:
 <poem>
@@ -39,6 +38,21 @@ Response:
   "transcriptionSessionId": "sessionId"
 }
 </poem>
+
+===Stream Audio Bytes===
+Transcription service websocket endpoint: <code>wss://na-prod.meetscribeapi.com/speech/{sessionId}</code>
+
+Stream raw pcm audio bytes to this websocket.
+
+Response
+<poem>
+{
+  "text": "Speech to text",
+  "confidence": "0.00 - 1.00",
+  "isFinal": "boolean, true or false"
+}
+</poem>
+
 ==Downsampling==
 
 ==Caveats==
