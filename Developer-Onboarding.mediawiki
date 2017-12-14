@@ -23,6 +23,7 @@ Post to RestEndpoint:
 <code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
 
 Request:
+<code>
 <poem>
 {
   "credentialId": "Temporarily not needed",
@@ -30,6 +31,7 @@ Request:
   "languageCode": "de-DE | en-AU | en-CA | en-GB | en-US | es-ES fr-FR | it-IT | ja-JP | yue-Hant-HK | cmn-Hans-CN"
 }
 </poem>
+</code>
 
 Response:
 <poem>
