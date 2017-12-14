@@ -16,7 +16,9 @@ Transcription service websocket endpoint:
 TBD
 
 ==Flow==
-Perform speech to text transcription requires 2 steps. First, getting a sessionId view rest call. Second, streaming audio via websocket. Audio can only streamed for 60 seconds before the websocket will automatically be closed. This is too help will load balancing. In order to stream for longer than 60s, use the sessionId to immediately reopen the websocket on close.
+Performing speech to text transcription requires 2 steps. 
+# Obtain sessionId view rest call. 
+# Streaming audio via websocket. Audio can only be streamed for 60 seconds before websocket needs to be recreated. See caveats.
 
 ===Request a SessionId===
 Post to RestEndpoint:
@@ -94,3 +96,4 @@ Audio needs to be downsampled to 16000Hz, it will not work otherwise. This has t
 
 ==Caveats==
 * Every speech to text transcript that is return with isFinal flag set to true, destroy the current websocket and recreate it.
+* Audio can only streamed for 60 seconds before the websocket will automatically be closed. This is to help will load balancing. In order to stream for longer than 60s, use the sessionId to immediately reopen the websocket on close.
