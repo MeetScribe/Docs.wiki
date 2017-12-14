@@ -13,7 +13,25 @@ Transcription service websocket endpoint:
 TBD
 
 ==Flow==
+Perform speech to text transcription requires 2 steps. First, getting a sessionId view rest call. Second, streaming audio via websocket. Audio can only streamed for 60 seconds before the websocket will automatically be closed. This is too help will load balancing. In order to stream for longer than 60s, use the sessionId to immediately reopen the websocket on close.
 
+===Request a SessionId===
+Post to RestEndpoint:
+<code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
+
+Request:
+<code>
+{
+  "credentialId": "Temporarily not needed",
+  "credentialSecret": "Temporarily not needed",
+  "languageCode": "de-DE en-AU en-CA en-GB en-US es-ES fr-FR it-IT ja-JP yue-Hant-HK cmn-Hans-CN"
+}
+</code>
+
+Response:
+<code>
+
+</code>
 ==Downsampling==
 
 ==Caveats==
