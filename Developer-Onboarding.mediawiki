@@ -1,1 +1,11 @@
 ==Endpoints==
+
+==Authentication==
+===Getting API Keys===
+TBD
+
+==Flow==
+
+==Downsampling==
+
+==Caveats==
