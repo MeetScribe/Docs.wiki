@@ -1,6 +1,9 @@
 # Summarization
 
 ## Endpoint
+```
+https://na-prod.meetscribeapi.com/v1/summary
+```
 
 ## Request
 ```
