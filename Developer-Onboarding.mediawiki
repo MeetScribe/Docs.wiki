@@ -56,8 +56,11 @@ Response
 ```
 
 ==Downsampling==
-Audio needs to be downsampled to 16000Hz, it will not work otherwise. This has to be done on the client. Here is a Typescript example:
+* Audio format needs to PCM. This is generally the raw audio format returned from the microphone (See https://en.wikipedia.org/wiki/Pulse-code_modulation for more info)
+* PCM audio is usually recorded at 44KHz, this needs to be down sampled to 16KHz before our neural nets will recognize any speech.
 
+
+Downsampling Algorithm
 ```
   /**
    * Use this method to downsample raw PCM data from the microphone
