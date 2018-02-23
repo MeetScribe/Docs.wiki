@@ -25,21 +25,21 @@ Post to RestEndpoint:
 <code>https://na-prod.meetscribeapi.com/v1/transcriptions/external</code>
 
 Request:
-<poem>
+```
 {
   "credentialId": "Temporarily not needed",
   "credentialSecret": "Temporarily not needed",
   "languageCode": "de-DE | en-AU | en-CA | en-GB | en-US | es-ES fr-FR | it-IT | ja-JP | yue-Hant-HK | cmn-Hans-CN"
 }
-</poem>
+```
 
 
 Response:
-<poem>
+```
 {
   "transcriptionSessionId": "sessionId"
 }
-</poem>
+```
 
 ===Stream Audio Bytes===
 Transcription service websocket endpoint: <code>wss://na-prod.meetscribeapi.com/speech/{sessionId}</code>
@@ -47,18 +47,18 @@ Transcription service websocket endpoint: <code>wss://na-prod.meetscribeapi.com/
 Stream raw pcm audio bytes to this websocket.
 
 Response
-<poem>
+```
 {
   "text": "Speech to text",
   "confidence": "0.00 - 1.00",
   "isFinal": "boolean, true or false"
 }
-</poem>
+```
 
 ==Downsampling==
 Audio needs to be downsampled to 16000Hz, it will not work otherwise. This has to be done on the client. Here is a Typescript example:
 
-<poem>
+```
   /**
    * Use this method to downsample raw PCM data from the microphone
    * @param buffer: PCM audio data
@@ -92,7 +92,7 @@ Audio needs to be downsampled to 16000Hz, it will not work otherwise. This has t
 
     return result;
   }
-</poem>
+```
 
 ==Caveats==
 * Every speech to text transcript that is return with isFinal flag set to true, destroy the current websocket and recreate it.
